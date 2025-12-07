@@ -1,0 +1,13 @@
+site_name: User Sync API — Documentation Portfolio
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - Integration guide: page1-integration-guide.md
+  - Authentication & API keys: page2-authentication.md
+  - Endpoint reference: page3-endpoints.md
+  - Webhooks: page4-webhooks.md
+  - Errors & rate limiting: page5-errors-rate-limits.md
+  - Troubleshooting: page6-troubleshooting.md
